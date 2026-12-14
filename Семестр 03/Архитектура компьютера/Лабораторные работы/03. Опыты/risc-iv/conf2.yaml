@@ -1,0 +1,14 @@
+limit: 1000
+memory_size: 8192
+
+memory_mapped_io:
+  0x84: []
+
+reports:
+  - name: "Registers"
+    slice: last
+    view: |
+      zero: {zero:dec}
+      t0: {t0:dec}
+      t1: {t1:dec}
+      output: {io:0x84:dec}

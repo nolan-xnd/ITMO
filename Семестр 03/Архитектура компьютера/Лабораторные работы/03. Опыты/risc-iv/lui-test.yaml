@@ -1,0 +1,11 @@
+limit: 1000
+memory_size: 8192
+
+reports:
+  - name: "Registers"
+    slice: last
+    view: |
+      t0: {t0:dec}
+      t1: {t1:dec}
+      t2: {t2:dec}
+      t3: {t3:dec}
